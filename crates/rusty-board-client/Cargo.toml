@@ -1,0 +1,16 @@
+[package]
+name = "rusty-board-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+smol = { workspace = true }
+smol-hyper = { workspace = true }
+hyper = { workspace = true, features = ["client"] }
+http-body-util = { workspace = true }
+http = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }

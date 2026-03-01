@@ -1,0 +1,31 @@
+[workspace]
+members = ["crates/rusty-board-server", "crates/rusty-board-client"]
+resolver = "2"
+
+[workspace.dependencies]
+smol = "2"
+smol-hyper = "0.1"
+hyper = { version = "1", features = ["http1"] }
+http-body-util = "0.1"
+http = "1"
+bytes = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+log = "0.4"
+env_logger = "0.11"
+rusty-board-server = { path = "crates/rusty-board-server" }
+rusty-board-client = { path = "crates/rusty-board-client" }
+
+[package]
+name = "rusty-board"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusty-board-server = { workspace = true }
+rusty-board-client = { workspace = true }
+smol = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+env_logger = { workspace = true }
